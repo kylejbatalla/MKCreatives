@@ -25,7 +25,7 @@
 <!-- NAV -->
 <header class="nav" id="nav">
   <div class="wrap nav-inner">
-    <a href="#top" class="brand">MK CREATIVES</a>
+    <a href="#top" class="brand" aria-label="MK Creatives — home"><img class="brand-logo" src="assets/mk-logo-nav.png" alt="MK Creatives" /></a>
     <nav class="nav-links" id="navLinks">
       <a href="#services">Services</a>
       <a href="#about">About</a>
@@ -39,74 +39,126 @@
 
 <!-- HERO -->
 <section class="hero" id="top">
+  <!-- HERO VIDEO — swap the placeholder for your video:
+       1. Put your file in assets/ (e.g. assets/hero.mp4)
+       2. Uncomment the <video> below
+       3. Delete the temporary .hero-photo <img> -->
+  <div class="hero-media" aria-hidden="true">
+    <!--
+    <video class="hero-video" autoplay muted loop playsinline preload="auto" poster="assets/hero-poster.jpg">
+      <source src="assets/hero.mp4" type="video/mp4" />
+    </video>
+    -->
+    <!-- Temporary hero background photo — remove when the video is added -->
+    <img class="hero-video hero-photo" src="assets/male-dj-playing-music-club-260nw-2510719455.jpg" alt="" />
+  </div>
+  <div class="hero-overlay" aria-hidden="true"></div>
   <div class="hero-inner">
-    <img class="hero-logo" src="assets/mk-logo.png" alt="MK Creatives — DJ and Videography" />
     <h1>Professional <span class="gold-text">DJ</span> <span class="amp">&amp;</span> <span class="gold-text">Cinematography</span> Services</h1>
-        <p class="tag">Turning weddings, clubs, and private events into moments worth replaying.</p>
+        <p class="tag">Based in Salinas, Ca</p>
 
     <div class="hero-cta">
-      <a href="#contact" class="btn btn-ghost">Book Your Date</a>
-      <a href="#services" class="btn btn-ghost">Explore Services</a>
+      <a href="#contact" class="btn btn-ghost">Book Today!</a>
     </div>
   </div>
 </section>
 
 <!-- SERVICES -->
-<section class="section services" id="services">
-  <div class="wrap">
+<section class="services" id="services">
+  <div class="svc-pin">
+  <div class="wrap svc-fit" id="svcFit">
     <div class="section-head reveal">
-      <span class="eyebrow">What I Do</span>
-      <h2>Two Crafts, <span class="gold-text">One Vision</span></h2>
+      <h2><span class="gold-text">Hire Me For Your Next Event!</span></h2>
       <div class="rule"></div>
-      <p>Book the DJ, the videographer, or both as a seamless package — the same taste for energy and timing runs through every set and every frame.</p>
+      <p>Book the DJ, the videographer, or both as a seamless package.</p>
     </div>
-    <div class="svc-grid">
-      <article class="svc-card reveal">
-        <div class="svc-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="url(#g1)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-            <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4dc8f"/><stop offset="1" stop-color="#b8860b"/></linearGradient></defs>
-            <circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/>
-          </svg>
+
+    <!-- Turntable mixer: scrolling through the pinned section drives the crossfader -->
+        <div class="mix-stage reveal">
+          <div class="decks">
+            <!-- DECK A -->
+            <article class="deck deck-a" id="deckA" data-side="0">
+              <div class="deck-top">
+                <div class="platter">
+                  <div class="vinyl" id="vinylA">
+                    <div class="vinyl-label">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="#1a1200" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/>
+                      </svg>
+                    </div>
+                  </div>
+                  <div class="tonearm" aria-hidden="true"><span class="arm-pivot"></span><span class="arm-rod"></span><span class="arm-head"></span></div>
+                </div>
+                <div class="deck-meta">
+                  <span class="deck-ch">Deck A</span>
+                  <h3 class="deck-title">DJ Services</h3>
+                  <span class="on-air"><i></i>On Air</span>
+                </div>
+              </div>
+              <p>Reading the room and building the night — clean mixing, curated crowd-movers, and pro sound that keeps the energy exactly where it should be.</p>
+              <ul class="svc-list">
+                <li>Weddings, receptions &amp; private parties</li>
+                <li>Clubs, lounges &amp; nightlife events</li>
+                <li>Custom playlists &amp; live requests</li>
+                <li>Professional sound &amp; lighting setup</li>
+                <li>MC &amp; event flow coordination</li>
+              </ul>
+            </article>
+
+            <!-- DECK B -->
+            <article class="deck deck-b" id="deckB" data-side="1">
+              <div class="deck-top">
+                <div class="platter">
+                  <div class="vinyl" id="vinylB">
+                    <div class="vinyl-label">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="#fff3e0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="6" width="13" height="12" rx="2"/><path d="M15 10l6-3v10l-6-3z"/>
+                      </svg>
+                    </div>
+                  </div>
+                  <div class="tonearm" aria-hidden="true"><span class="arm-pivot"></span><span class="arm-rod"></span><span class="arm-head"></span></div>
+                </div>
+                <div class="deck-meta">
+                  <span class="deck-ch">Deck B</span>
+                  <h3 class="deck-title">Videography</h3>
+                  <span class="on-air"><i></i>Rolling</span>
+                </div>
+              </div>
+              <p>Cinematic coverage with intention — capturing the atmosphere, the details, and the people so the story feels as alive on screen as it did in the room.</p>
+              <ul class="svc-list">
+                <li>Event &amp; wedding films</li>
+                <li>Music videos &amp; performance recaps</li>
+                <li>Brand, promo &amp; social content</li>
+                <li>Highlight reels &amp; short-form edits</li>
+                <li>Color grading &amp; polished delivery</li>
+              </ul>
+            </article>
+          </div>
+
+          <!-- MIXER / CROSSFADER -->
+          <div class="mixer">
+            <div class="mix-ch mix-ch-a"><span class="mix-lbl">A · DJ</span><div class="vu" id="vuA"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+            <div class="xfader" id="xfader" role="slider" tabindex="0" aria-label="Crossfader between DJ services and videography" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+              <div class="xf-track"></div>
+              <div class="xf-cap" id="xfCap"></div>
+            </div>
+            <div class="mix-ch mix-ch-b"><div class="vu" id="vuB"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="mix-lbl">B · VIDEO</span></div>
+            <p class="mix-hint">Keep scrolling or slide the crossfader</p>
+          </div>
         </div>
-        <div class="kicker">DJ Services</div>
-        <p>Reading the room and building the night — clean mixing, curated crowd-movers, and pro sound that keeps the energy exactly where it should be.</p>
-        <ul class="svc-list">
-          <li>Weddings, receptions &amp; private parties</li>
-          <li>Clubs, lounges &amp; nightlife events</li>
-          <li>Custom playlists &amp; live requests</li>
-          <li>Professional sound &amp; lighting setup</li>
-          <li>MC &amp; event flow coordination</li>
-        </ul>
-      </article>
-      <article class="svc-card reveal">
-        <div class="svc-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="url(#g2)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-            <defs><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4dc8f"/><stop offset="1" stop-color="#c8121f"/></linearGradient></defs>
-            <rect x="2" y="6" width="13" height="12" rx="2"/><path d="M15 10l6-3v10l-6-3z"/>
-          </svg>
-        </div>
-        <div class="kicker">Videography</div>
-        <p>Cinematic coverage with intention — capturing the atmosphere, the details, and the people so the story feels as alive on screen as it did in the room.</p>
-        <ul class="svc-list">
-          <li>Event &amp; wedding films</li>
-          <li>Music videos &amp; performance recaps</li>
-          <li>Brand, promo &amp; social content</li>
-          <li>Highlight reels &amp; short-form edits</li>
-          <li>Color grading &amp; polished delivery</li>
-        </ul>
-      </article>
-    </div>
+  </div>
   </div>
 </section>
 
 <!-- ABOUT -->
 <section class="section" id="about">
   <div class="wrap about-grid">
-    <div class="about-media reveal">
-      <img src="assets/mk-logo.png" alt="MK Creatives logo" />
+    <div class="about-media about-photo reveal">
+      <!-- Placeholder photo — swap for your own -->
+      <img src="assets/male-dj-playing-music-club-260nw-2510719455.jpg" alt="MK Creatives DJ performing behind the decks" />
     </div>
     <div class="about-copy reveal">
-      <span class="eyebrow">The Story</span>
+      <span class="eyebrow">About Me</span>
       <h2>Behind <span class="gold-text">MK Creatives</span></h2>
       <div class="rule" style="margin-left:0"></div>
       <p>MK Creatives is built on a simple idea: the sound and the visuals of an event should come from the same instinct. As both a DJ and a videographer, I get to shape how a night feels <em>and</em> how it's remembered.</p>
