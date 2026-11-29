@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>MK Creatives — DJ &amp; Videography</title>
 <meta name="description" content="MK Creatives — professional DJ and videography for weddings, clubs, and private events. Sound and visuals with the same signature. Book your date." />
-<link rel="icon" type="image/png" href="assets/mk-logo-256.png" />
+<link rel="icon" type="image/png" href="assets/mk-logo-main-256.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
@@ -25,11 +25,16 @@
 <!-- NAV -->
 <header class="nav" id="nav">
   <div class="wrap nav-inner">
-    <a href="#top" class="brand" aria-label="MK Creatives — home"><img class="brand-logo" src="assets/mk-logo-nav.png" alt="MK Creatives" /></a>
+    <a class="nav-ig" href="https://www.instagram.com/mk_crv/" target="_blank" rel="noopener" aria-label="MK on Instagram">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg>
+    </a>
     <nav class="nav-links" id="navLinks">
       <a href="#services">Services</a>
       <a href="#about">About</a>
       <a href="#contact" class="nav-cta">Book Now</a>
+      <a class="nav-ig-menu" href="https://www.instagram.com/mk_crv/" target="_blank" rel="noopener" aria-label="MK on Instagram">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg>
+      </a>
     </nav>
     <div class="burger" id="burger" aria-label="Menu" role="button" tabindex="0">
       <span></span><span></span><span></span>
@@ -39,23 +44,19 @@
 
 <!-- HERO -->
 <section class="hero" id="top">
-  <!-- HERO VIDEO — swap the placeholder for your video:
-       1. Put your file in assets/ (e.g. assets/hero.mp4)
-       2. Uncomment the <video> below
-       3. Delete the temporary .hero-photo <img> -->
   <div class="hero-media" aria-hidden="true">
-    <!--
-    <video class="hero-video" autoplay muted loop playsinline preload="auto" poster="assets/hero-poster.jpg">
-      <source src="assets/hero.mp4" type="video/mp4" />
+    <video class="hero-video" autoplay muted loop playsinline preload="auto" poster="assets/mk-crv-poster.jpg">
+      <source src="assets/mk-crv.mp4" type="video/mp4" />
     </video>
-    -->
-    <!-- Temporary hero background photo — remove when the video is added -->
-    <img class="hero-video hero-photo" src="assets/male-dj-playing-music-club-260nw-2510719455.jpg" alt="" />
   </div>
   <div class="hero-overlay" aria-hidden="true"></div>
   <div class="hero-inner">
-    <h1>Professional <span class="gold-text">DJ</span> <span class="amp">&amp;</span> <span class="gold-text">Cinematography</span> Services</h1>
-        <p class="tag">Based in Salinas, Ca</p>
+    <h1 class="hero-disc">
+      <span class="sr-only">MarKelly In The Mix — Professional DJ &amp; Cinematography Services</span>
+      <img class="disc-spin" src="assets/mk-disc.webp?v=3" alt="" aria-hidden="true" />
+      <img class="disc-text" src="assets/mk-disc-text.webp?v=3" alt="" aria-hidden="true" />
+    </h1>
+        <p class="tag">Professional DJ &amp; Videography services based in Salinas, CA</p>
 
     <div class="hero-cta">
       <a href="#contact" class="btn btn-ghost">Book Today!</a>
@@ -69,7 +70,6 @@
   <div class="wrap svc-fit" id="svcFit">
     <div class="section-head reveal">
       <h2><span class="gold-text">Hire Me For Your Next Event!</span></h2>
-      <div class="rule"></div>
       <p>Book the DJ, the videographer, or both as a seamless package.</p>
     </div>
 
@@ -97,8 +97,8 @@
               </div>
               <p>Reading the room and building the night — clean mixing, curated crowd-movers, and pro sound that keeps the energy exactly where it should be.</p>
               <ul class="svc-list">
+                <li>English speaking MC/host optional</li>
                 <li>Weddings, receptions &amp; private parties</li>
-                <li>Clubs, lounges &amp; nightlife events</li>
                 <li>Custom playlists &amp; live requests</li>
                 <li>Professional sound &amp; lighting setup</li>
                 <li>MC &amp; event flow coordination</li>
@@ -137,12 +137,12 @@
 
           <!-- MIXER / CROSSFADER -->
           <div class="mixer">
-            <div class="mix-ch mix-ch-a"><span class="mix-lbl">A · DJ</span><div class="vu" id="vuA"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+            <div class="mix-ch mix-ch-a"><span class="mix-lbl">A · DJ</span></div>
             <div class="xfader" id="xfader" role="slider" tabindex="0" aria-label="Crossfader between DJ services and videography" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
               <div class="xf-track"></div>
               <div class="xf-cap" id="xfCap"></div>
             </div>
-            <div class="mix-ch mix-ch-b"><div class="vu" id="vuB"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="mix-lbl">B · VIDEO</span></div>
+            <div class="mix-ch mix-ch-b"><span class="mix-lbl">B · VIDEO</span></div>
             <p class="mix-hint">Keep scrolling or slide the crossfader</p>
           </div>
         </div>
@@ -152,15 +152,9 @@
 
 <!-- ABOUT -->
 <section class="section" id="about">
-  <div class="wrap about-grid">
-    <div class="about-media about-photo reveal">
-      <!-- Placeholder photo — swap for your own -->
-      <img src="assets/male-dj-playing-music-club-260nw-2510719455.jpg" alt="MK Creatives DJ performing behind the decks" />
-    </div>
+  <div class="wrap about-wrap">
     <div class="about-copy reveal">
-      <span class="eyebrow">About Me</span>
-      <h2>Behind <span class="gold-text">MK Creatives</span></h2>
-      <div class="rule" style="margin-left:0"></div>
+      <h2>About Me</h2>
       <p>MK Creatives is built on a simple idea: the sound and the visuals of an event should come from the same instinct. As both a DJ and a videographer, I get to shape how a night feels <em>and</em> how it's remembered.</p>
       <p>From the first beat to the final cut, every project gets the same obsession with timing, energy, and detail. Whether it's a packed dance floor or a quiet moment worth immortalizing, the goal is always the same — make it unforgettable, then make it last.</p>
     </div>
@@ -171,9 +165,7 @@
 <section class="section contact" id="contact">
   <div class="wrap contact-grid">
     <div class="contact-copy reveal">
-      <span class="eyebrow">Let's Work</span>
-      <h2>Book Your <span class="gold-text">Date</span></h2>
-      <div class="rule" style="margin-left:0"></div>
+      <h2>Book Your Date</h2>
       <p>Tell me about your event and what you're picturing. I'll get back to you with availability and the right package for the night.</p>
       <div class="contact-methods">
         <a class="cm" href="https://instagram.com/mk_crv" target="_blank" rel="noopener">
@@ -209,7 +201,6 @@
       </div>
       <div class="field"><label for="details">Event Details</label><textarea id="details" name="details" placeholder="Type of event, location, vibe you're going for…"></textarea></div>
       <button type="submit" class="btn btn-gold">Send Booking Request</button>
-      <p class="form-note" id="formNote">Opens your email app with the details filled in.</p>
     </form>
   </div>
 </section>
@@ -217,7 +208,7 @@
 <!-- FOOTER -->
 <footer>
   <div class="wrap">
-    <img class="foot-logo" src="assets/mk-logo.png" alt="MK Creatives" />
+    <img class="foot-logo" src="assets/mk-logo-main-nav.png" alt="MK Creatives" />
     <div class="foot-social">
       <a href="https://instagram.com/mk_crv" target="_blank" rel="noopener" aria-label="Instagram">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg>

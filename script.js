@@ -53,7 +53,6 @@ form.addEventListener('submit', (e) => {
   const deckA = document.getElementById('deckA'), deckB = document.getElementById('deckB');
   const vinylA = document.getElementById('vinylA'), vinylB = document.getElementById('vinylB');
   const armA = deckA.querySelector('.tonearm'), armB = deckB.querySelector('.tonearm');
-  const vuA = [...document.querySelectorAll('#vuA i')], vuB = [...document.querySelectorAll('#vuB i')];
   const fader = document.getElementById('xfader'), cap = document.getElementById('xfCap');
   const narrow = window.matchMedia('(max-width:860px)');
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -130,15 +129,10 @@ form.addEventListener('submit', (e) => {
 
   // Spin the records at a speed set by each channel's level (33⅓ rpm ≈ 200°/s)
   let angA = 0, angB = 0, last = 0, visible = false, raf = 0;
-  const vuLight = (bars, lvl, t, seed) => {
-    const n = Math.round(bars.length * lvl * (.75 + .25 * Math.abs(Math.sin(t / 140 + seed))));
-    bars.forEach((b, i) => b.classList.toggle('on', i < n));
-  };
   function tick(t) {
     const dt = last ? Math.min(.05, (t - last) / 1000) : 0; last = t;
     angA = (angA + 200 * lvlA * dt) % 360; angB = (angB + 200 * lvlB * dt) % 360;
     vinylA.style.transform = `rotate(${angA}deg)`; vinylB.style.transform = `rotate(${angB}deg)`;
-    vuLight(vuA, lvlA, t, 0); vuLight(vuB, lvlB, t, 1.7);
     raf = visible ? requestAnimationFrame(tick) : 0;
   }
   new IntersectionObserver(([e]) => {
